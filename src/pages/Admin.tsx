@@ -63,7 +63,7 @@ export function Admin() {
               <Lock size={28} className="text-white/60" />
             </div>
             <h1 className="font-display text-2xl font-bold">Admin Panel</h1>
-            <p className="text-sm text-white/50 mt-2">Enter your password to manage VENTA.</p>
+            <p className="text-sm text-white/50 mt-2">Enter your password to manage VENTA..</p>
           </div>
           <input
             type="password"
