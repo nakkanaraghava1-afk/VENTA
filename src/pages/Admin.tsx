@@ -77,7 +77,7 @@ export function Admin() {
           />
           {err && <p className="text-xs text-red-400 mt-2">Incorrect password.</p>}
           <button type="submit" className="btn-primary w-full mt-4">Enter</button>
-          <p className="text-xs text-white/30 text-center mt-4">Demo password: venta2024</p>
+          
         </form>
       </div>
     );
